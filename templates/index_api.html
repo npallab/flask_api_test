@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask + JS Prediction</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+</head>
+<body>
+    <h2>Booking Prediction (JS Version)</h2>
+    
+    <form id="predictionForm">
+        <input type="text" id="user_name" placeholder="Guest Name" required>
+        <input type="number" id="feature1" placeholder="Lead Time" required>
+        <input type="number" id="feature2" placeholder="Room Type" required>
+        <button type="submit">Predict Now</button>
+    </form>
+
+    <div id="resultSection" style="display:none; margin-top: 20px; padding: 15px; background: #e0e0e0; border-radius: 5px;">
+        <h3>Result: <span id="predictionText"></span></h3>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
